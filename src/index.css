@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --color-maroon-primary: #800020;
+    --color-maroon-deep: #4c0519;
+    --color-maroon-hover: #9f1239;
+    --color-rose-soft: #fdf2f4;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #faf7f7;
+    color: #292524;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #881337;
+}
+
+.table-scroll-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f5f5f4;
+}
+
+/* Custom SweetAlert2 Styling */
+.swal2-popup.wedding-swal {
+  border-radius: 1rem !important;
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  border: 1px solid #fecdd3 !important;
+  box-shadow: 0 20px 25px -5px rgba(128, 0, 32, 0.1), 0 8px 10px -6px rgba(128, 0, 32, 0.1) !important;
+}
+
+.swal2-confirm.wedding-swal-confirm {
+  background-color: #881337 !important;
+  border-radius: 0.5rem !important;
+  font-weight: 600 !important;
+  padding: 0.625rem 1.25rem !important;
+}
+
+.swal2-cancel.wedding-swal-cancel {
+  background-color: #e2e8f0 !important;
+  color: #334155 !important;
+  border-radius: 0.5rem !important;
+  font-weight: 500 !important;
+  padding: 0.625rem 1.25rem !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Buku Tamu Digital Pernikahan",
+  "description": "Dashboard Buku Tamu Digital Pernikahan modern dengan integrasi Google Spreadsheet & Apps Script, RBAC dinamis, dan QR Check-in.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
